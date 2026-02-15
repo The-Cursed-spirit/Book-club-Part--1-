@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mount Caramel Book Club</title>
+</head>
+
+<body>
+
+    <!-- Heading-->
+    <h1>Mount Caramel Book Club</h1>
+
+    <!-- Intro-->
+    <h2>Welcome to Mount Caramel Book Club</h2>
+    <p>The Mount Caramel Book Clup is an online community of book readers in Mount Caramel school.. </p>
+
+    <!-- content-1 -->
+
+    <h2>Meet our teachers.</h2>
+    <h3>Ms.Emma</h3>
+    <p>She teaches elementry school kids. She has bachelor's degree in Elementry education.</p><br>
+
+    <h3>Ms.Caroline</h3>
+    <p>She teaaches secondary school and high school kids. She has Master's of Arts..</p>
+
+    <!-- content - 2 -->
+    <h2>Book Reviews</h2>
+    <h3>Alice in the wonderland</h3>
+    <strong>Amit: </strong><q> I loved reading This book. A must read For everyone</q><br>
+    <p><strong>Skhar: </strong><q>I realy enjoyed reading this book.</q></p>
+
+    <!-- Bestseller Section -->
+    <h2>Best Sellers</h2>
+    <em>THe Woman in the Window:</em> by <em>A.J.Finn</em>
+    <em>Stand By Me</em> by <em>S.D.Robertson</em><br>
+
+    <!-- Contacy Info -->
+    <h2>Contact Us Mrs, Caroline</h2>
+    <p>Phone No. : +1124533</p>
+    <address>36th Main, Palm Sreet, Delhi-36035</address>
+
+</body>
+</html>
